@@ -1,20 +1,22 @@
 # Hello 👋, I'm K S Nauman Ahmed
 ### Learner
 
-Working every day to become a high-performing Software Development Engineer with strong technical depth and hands-on practical experience.
+Working every day to become a new me from yesterday .
 
-I’m currently focused on MERN Stack Development and DSA to sharpen my problem-solving abilities. I also contribute to open-source projects and build real-world applications that apply the skills I learn—helping me break out of “tutorial hell” and use AI as a tool for guidance rather than something to depend on.
+I’m currently focused on MERN Stack Development and DSA to sharpen my problem-solving abilities. I currently filling a gap of knowledge and build real-world applications that apply the skills I learn—helping me break out of “tutorial hell” and use AI as a tool for guidance rather than something to depend on.
 
-I strongly believe in consistent effort, deep learning, and building practical projects that solve real problems. Every day, I aim to improve a little more and move closer to my long-term goals.
+I strongly believe in consistent effort, deep learning (Not being author of work which AI did :)). I aim to improve a little more and move closer to my long-term goals.
 
 ---
 ### What I'm Hustling On
 
 
-- Solving DSA daily to strengthen my problem-solving skills  
-- Exploring new topics and advanced concepts in the MERN stack  
-- Building a WhatsApp chatbot inspired by WeChat  
-- Actively understanding the codebase of Meshery (an open-source project) and contributing to it
+- Solving DSA daily to strengthen my problem-solving skills  (DP Right NOW)
+- Exploring new topics and advanced concepts in Tech   
+- Building a WhatsApp chatbot inspired by WeChat  (delayed) 
+- ...
+
+- there is always a gap of knowledge so i keep on learning new things apart from Tech too
 
 ## Contact Me
 <p>
