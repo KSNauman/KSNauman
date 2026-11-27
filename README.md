@@ -1,137 +1,55 @@
-# Hello 👋, I'm K S Nauman Ahmed
-### Learner
+# Hi, I'm K S Nauman Ahmed 👋
 
-Working every day to become a new me from yesterday .
+**Backend engineer (Java · Spring Boot · PostgreSQL) who also builds computer-vision systems.**
+Apprentice at **EdgeVerve (Infosys)** · Final-year B.E. in AI & ML, BITM, Bengaluru
 
-I’m currently focused on MERN Stack Development and DSA to sharpen my problem-solving abilities. I currently filling a gap of knowledge and build real-world applications that apply the skills I learn—helping me break out of “tutorial hell” and use AI as a tool for guidance rather than something to depend on.
-
-I strongly believe in consistent effort, deep learning (Not being author of work which AI did :)). I aim to improve a little more and move closer to my long-term goals.
+<p>
+  <a href="https://linkedin.com/in/k-s-nauman-ahmed-7212022aa/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ksnauman639@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://leetcode.com/u/Nauman_K_S/"><img src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?&style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+</p>
 
 ---
-### What I'm Hustling On
 
+## 🔧 What I build
 
-- Solving DSA daily to strengthen my problem-solving skills  (DP Right NOW)
-- Exploring new topics and advanced concepts in Tech   
-- Building a WhatsApp chatbot inspired by WeChat  (delayed) 
-- ...
+- **Backend services:** REST APIs, JWT auth with roles, microservices (Eureka, API Gateway), PostgreSQL, Docker Compose
+- **Computer vision:** YOLOv8 detection and pose, MediaPipe, signal processing (rPPG, FFT)
+- **Full-stack when needed:** React, Node/Express
 
-- there is always a gap of knowledge so i keep on learning new things apart from Tech too
+## ⭐ Featured projects
 
-## Contact Me
-<p>
-  <a href="https://linkedin.com/in/k-s-nauman-ahmed-7212022aa/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-   <a href="mailto:ksnauman639@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+### [EduVision](https://github.com/KSNauman/eduvision): AI story studio for young children
+A 5-service platform that turns children's drawings into animated video stories, with role-based dashboards for admins, teachers, parents and students.
+- **Stack:** Express · Prisma/PostgreSQL · JWT auth with roles · React · Python (YOLOv8-Pose, MediaPipe, ARAP retargeting)
+- **My part:** system architecture, platform API, portal, the integration contract between services, story-engine pipeline integration *(final-year team project, 4 members)*
 
+### [HRMonitor](https://github.com/KSNauman/hrmonitor-rppg): heart rate from a webcam
+Contactless heart-rate measurement: YOLOv8 face detection, multi-region rPPG signal, band-pass filtering and FFT, streamed through a Flask dashboard.
 
+### [Restaurant Management Microservices](https://github.com/KSNauman/restaurant-management-microservices)
+Spring Boot 4 + Spring Cloud (Eureka, Gateway), PostgreSQL, Swagger, one-command Docker Compose setup.
 
-## Leetcode 
-<p>
-  <a href="https://leetcode.com/u/Nauman_K_S/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?&style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode">
-  </a>
-</p>
+### [Library Management API](https://github.com/KSNauman/library-management-jwt-api)
+Spring Security + JWT, role-based CRUD, OpenAPI docs.
 
-## Skills
+## 🌍 Open source
+- **[Sistent #1187](https://github.com/layer5io/sistent/pull/1187)** (merged): fixed icons rendering invisible by default in Layer5's design system, used by the CNCF project Meshery
 
+## 🛠️ Tech
 <p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="node" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="express" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="36" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring" width="36" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="36" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="36" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="36" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" alt="OpenCV" width="36" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="36" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="36" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="36" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="36" height="36"/>
 </p>
 
-## Projects
-### WanderLust
-Wanderlust is a marketplace-style listing application where users can explore and filter different places, events, or items. It is built using Node.js, Express, MongoDB (Mongoose), and EJS templates.
-
-The app allows:
- - Displaying all listings on the home page
- - Filtering listings by categories like Trending, Popular, New
- - Full CRUD operations (Create, Read, Update, Delete) for listings
- - Adding and managing user reviews on listings
- - Validating data before saving to the database In short, Wanderlust works like a mini Airbnb/marketplace clone where users can browse listings, check details, and  - interact with them through reviews.
-
-[View Project](https://github.com/KSNauman/Wanderlust)
-
----
-
-### HR Measure (Mini Project)
-This project is a real-time camera-based heart rate detection application built using Flask, OpenCV, YOLOv8, NumPy, and SciPy. It uses computer vision and signal processing to estimate heart rate (BPM) without any physical sensor.
-
-The app allows:
- - Detecting a user’s face using a YOLOv8 ONNX face model
- - Extracting multiple ROIs (forehead + under-eyes) for accurate rPPG signal detection
- - Measuring heart rate using green-channel intensity, bandpass filtering, and FFT
- - Streaming real-time video processed through a Flask backend
- - Displaying BPM with live status messages (Gym Mode or Patient Mode)
- - Opening a native “Mirror View” window while safely sharing the camera feed
- - Switching between web-stream view and mirror view using multi-threading
- - Handling camera failures gracefully with fallback webcam logic
- - Smoothing and stabilizing BPM using rolling-window averaging
-
-In short, this project works like a real-time biomedical vision system, using only a webcam to detect heart rate with rPPG-based signal extraction and a clean Flask dashboard for monitoring.
-
-
----
-### Other Projects & Learning Activities
-Here are some additional projects I built while learning React, JavaScript, MongoDB, and full-stack concepts.  
-
----
-
-#### Major Learning Projects  
-
-- **User Management App** – CRUD operations, user flows, and interface logic  
-  🔗 https://github.com/KSNauman/User-Management-App  
-
-- **Spotify Clone (UI Only)** – Music player interface built using HTML/CSS/JS  
-  🔗 https://github.com/KSNauman/Spotify-clone  
-
-- **Weather App (React)** – Real-time weather fetching using public APIs  
-  🔗 https://github.com/KSNauman/Weather_App_React  
-
-- **MongoDB Relationship Learning** – Understanding refs, embedding & population in MongoDB  
-  🔗 https://github.com/KSNauman/Mongodb-relationships-learning  
-
----
-
-#### Frontend & React Practice  
-Focused projects to strengthen React fundamentals and UI logic:
-
-- **ToDo App (React)** – Task manager built using React state  
-  🔗 https://github.com/KSNauman/ToDo-React  
-
-- **Dynamic Display in React** – Re-rendering, conditional UI handling  
-  🔗 https://github.com/KSNauman/Dynamic-display-in-React-re-render-  
-
-- **React useState Practice** – Experiments to master state management  
-  🔗 https://github.com/KSNauman/React_useState_practice  
-
-- **Replica of Quora UI** – UI/UX replication for layout and styling practice  
-  🔗 https://github.com/KSNauman/Replica_of_quora-learning-  
-
----
-
-#### Concept Experiments & Learning Logs
-Small projects created to understand core concepts deeply:  
-
-- **Chats Learning Repo** – Basic chat UI logic experiments  
-  🔗 https://github.com/KSNauman/chats-learning-  
-
-- **Simon Says Game (JS)** – Strengthening JavaScript logic & events  
-  🔗 https://github.com/KSNauman/Simon_says-JS-based-  
-
-- **React Learning Process Repo** – Notes and small experiments from your React journey  
-  🔗 https://github.com/KSNauman/react_learningProcess  
-
+## 📈 Currently
+- Deepening system design and DSA in Java
+- Learning German (A1)
