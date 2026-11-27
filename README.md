@@ -19,7 +19,7 @@ Apprentice at **EdgeVerve (Infosys)** · Final-year B.E. in AI & ML, BITM, Benga
 
 ## ⭐ Featured projects
 
-### [EduVision](https://github.com/KSNauman/MajorProject-MVP.git): AI story studio for young children
+### [EduVision](https://github.com/KSNauman/MajorProject-MVP): AI story studio for young children
 A 5-service platform that turns children's drawings into animated video stories, with role-based dashboards for admins, teachers, parents and students.
 - **Stack:** Express · Prisma/PostgreSQL · JWT auth with roles · React · Python (YOLOv8-Pose, MediaPipe, ARAP retargeting)
 - **My part:** system architecture, platform API, portal, the integration contract between services, story-engine pipeline integration *(final-year team project, 4 members)*
